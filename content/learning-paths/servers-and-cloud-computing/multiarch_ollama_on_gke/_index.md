@@ -108,7 +108,7 @@ further_reading:
       type: documentation
   - resource:
       title: Getting started with Llama
-      link: https://dev.meta.ai/
+      link: https://dev.meta.ai/llama
       type: documentation
   - resource:
       title: Prepare to deploy an Arm workload in a Standard cluster
