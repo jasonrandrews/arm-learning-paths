@@ -104,7 +104,7 @@ Refer to the [Open-IoT-SDK repository](https://github.com/ARM-software/open-iot-
 
 ### TVM example
 
-To learn about TVM, refer to [Running TVM on bare metal Cortex-M55 and Ethos-U55 NPU with CMSIS-NN](https://tvm.apache.org/docs/).
+To learn about TVM, refer to [Running TVM on bare metal Cortex-M55 and Ethos-U55 NPU with CMSIS-NN](https://github.com/apache/tvm/blob/v0.14.0/apps/microtvm/ethosu/README.md).
 
 You will learn the basics of TVM and more about [CMSIS-NN](https://github.com/ARM-software/CMSIS-NN/), the software library of efficient neural network kernels for Cortex-M.
 

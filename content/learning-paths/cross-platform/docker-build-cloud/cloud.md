@@ -40,21 +40,13 @@ This message shows that your installation appears to be working correctly.
 If you do not see the message above, go to [Installing Docker](/install-guides/docker/) and follow the instructions to complete the installation.
 {{% /notice %}}
 
-In addition to having Docker installed, you will also need a Docker Hub account. 
-
-{{% notice Note %}}
-You will need a credit card to use Docker Build Cloud (you don't need to pay anything to try it, but you do need to enter your credit card details).
-
-You will need a Docker subscription for Docker Team or Docker Business to build multi-architecture images. Visit [Docker Build Cloud pricing](https://www.docker.com/pricing/) for more information.
-
-You can build single architecture images for free using a Docker Personal account and the included monthly minutes.
-{{% /notice %}}
+You also need a Docker Hub account with access to Docker Build Cloud. Docker Pro, Team, and Business include access. If you have Docker Personal, you can use the seven-day free trial for this Learning Path. To start the trial, sign in to the [Docker Build Cloud dashboard](https://app.docker.com/build/) and follow the prompts. See [Docker's Build Cloud access options](https://docs.docker.com/build-cloud/#get-docker-build-cloud) for details.
 
 It may help to review the first two sections of [Learn how to use Docker](/learning-paths/cross-platform/docker/) so that you are familiar with the basics before trying Docker Build Cloud.
 
 ## Create a Cloud Builder
 
-To get started, log in to Docker Build Cloud at https://build.docker.com using your Docker ID and password.
+Sign in to the [Docker Build Cloud dashboard](https://app.docker.com/build/) with your Docker account.
 
 Click on `Create new cloud builder`. The button is shown in the screen shot below.
 
@@ -72,62 +64,13 @@ Open a terminal on your local computer and log in with your Docker ID and passwo
 docker login
 ```
 
-Create the connection to the cloud builder on your local machine. Replace `username` with your Docker ID or the Organization for your Docker subscription.
+Connect to the cloud builder from your local machine. Replace `username` with the Docker Hub namespace that owns the builder. Use your Docker ID for a personal builder or the organization name for an organization builder.
 
 ```console
 docker buildx create --use --driver cloud username/cloud-builder1
 ```
 
-If you are using Docker Engine on Linux (not Docker Desktop), you will get the following error:
-
-```output
-ERROR: failed to find driver "cloud"
-```
-
-If you see this error, follow the steps in the next section. 
-
-If you don't see the error, you are likely using Docker Desktop and you can continue to the [Display the new cloud builder](#display-the-new-cloud-builder) section.
-
-### Additional steps for Docker Engine (Linux) 
-
-To use Docker Build Cloud, you need a version of `buildx` that includes cloud builder support. 
-
-Updating `buildx` requires the `jq` command. Install it using your package manager:
-
-```console
-sudo apt-get install jq -y
-```
-
-Use a text editor to copy the code below into a file named `update-buildx.sh`.
-
-The architecture is set to `arm64` but you can change it to match your system as needed.
-
-```console
-#!/bin/bash
-
-# Get download link for latest buildx binary. Set $ARCH to the CPU architecture (e.g. amd64, arm64)
-ARCH=arm64
-BUILDX_URL=$(curl -s https://raw.githubusercontent.com/docker/actions-toolkit/main/.github/buildx-lab-releases.json | jq -r ".latest.assets[] | select(endswith(\"linux-$ARCH\"))")
-
-# Download docker buildx with Hyrdobuild support
-mkdir -vp ~/.docker/cli-plugins/
-curl --silent -L --output ~/.docker/cli-plugins/docker-buildx $BUILDX_URL
-chmod a+x ~/.docker/cli-plugins/docker-buildx
-```
-
-The script comes from the Docker documentation on using Docker Build Cloud for CI. Refer to [Use Docker Build Cloud in CI](https://docs.docker.com/build/cloud/ci/) for more details. 
-
-Run the script:
-
-```console
-bash -x ./update-buildx.sh
-```
-
-Try again to create the cloud builder. Replace `username` with your Docker ID or Organization.
-
-```console
-docker buildx create --use --driver cloud username/cloud-builder1
-```
+If Buildx reports that it can't find the `cloud` driver, run `docker buildx version` to check your client version. Docker Engine users need Buildx 0.37.0 or later. See [Docker Build Cloud setup](https://docs.docker.com/build-cloud/setup/#use-docker-build-cloud-without-docker-desktop) for installation instructions, then retry the builder connection.
 
 ## Display the new cloud builder
 
@@ -227,44 +170,18 @@ sudo apt-get install qemu-user-static -y
 
 ## Multi-architecture build
 
-To build a multi-architecture image with a single command, you need to specify a list of architectures you want the image to support.
+Build one image for both Linux Arm64 and x86-64. Use `--push` to publish the result to Docker Hub. Replace `username` in the builder name with the namespace that owns your builder, and replace it in the image tag with the namespace you can push to.
 
-For example:
-
-```console 
-docker buildx build --platform linux/arm64,linux/arm/v7 --builder cloud-username-cloud-builder1 --tag cloud-build-test .
-```
-
-Multi-architecture images cannot be pulled automatically so the above command will generate an error: 
-
-```output
-ERROR: cloud pull for multi-node builds currently not supported
-```
-
-To build the multi-architecture image use `--push` to save it to your Docker Hub account. Make sure to add your Docker ID to the tag so that it can be pushed to your Docker Hub account.
-
-```console 
-docker buildx build --platform linux/arm64,linux/arm/v7 --builder cloud-username-cloud-builder1 --tag username/cloud-build-test --push .
-```
-
-You now have a multi-architecture image (two different Arm architectures) in your Docker Hub account which can be pulled and run on any computer, which is one of the architectures specified during the build. 
-
-To build for different architectures you can change the list specified with `--platform`:
-
-```console 
+```console
 docker buildx build --platform linux/arm64,linux/amd64 --builder cloud-username-cloud-builder1 --tag username/cloud-build-test --push .
 ```
 
-{{% notice Note %}}
-The above command will fail if you do not have a Docker Team or Docker Business subscription. 
-
-If you have Docker Personal or Docker Pro the error is:
+Inspect the published image. Look for entries for both `linux/arm64` and `linux/amd64`.
 
 ```console
-ERROR: failed to solve: FailedPrecondition: build cannot proceed concurrent build limit of 1 reached
+docker buildx imagetools inspect username/cloud-build-test
 ```
 
-If you are part of an organization with a Docker subscription, the command will succeed.
-{{% /notice %}}
+If Docker reports a build limit, check your trial or plan usage in the [Docker Build Cloud dashboard](https://app.docker.com/build/). You can also build a single platform by specifying only `linux/arm64`.
 
 Using a cloud service simplifies multi-architecture builds and shortens build time for complex images.

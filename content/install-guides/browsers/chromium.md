@@ -2,7 +2,7 @@
 ### Title the install tools article with the name of the tool to be installed
 ### Include vendor name where appropriate
 title: Chromium
-description: Install Chromium on Arm Linux or Windows on Arm and use a native open-source browser for development and testing.
+description: Install Chromium on Arm Linux or ungoogled-chromium on Windows on Arm for browser development and testing.
 
 ### Optional additional search terms (one per line) to assist in finding the article
 additional_search_terms:
@@ -27,7 +27,7 @@ layout: installtoolsall         # DO NOT MODIFY. Always true for tool install ar
 
 ## How do I install Chromium?
 
-The Chromium browser runs on Windows on Arm as a native ARM64 application, and is available on Arm Linux distributions.
+Install Chromium from your distribution on Arm Linux. On Windows on Arm, use the native ARM64 installer for ungoogled-chromium, a community build with Google service integration disabled.
 
 [The Chromium download page](https://www.chromium.org/getting-involved/download-chromium/) provides Chromium download options. 
 
@@ -55,22 +55,14 @@ sudo dnf install chromium -y
 
 Depending on your version of Ubuntu, Chromium may be installed as a snap from the [Canonical Snap Store](https://snapcraft.io/). 
 
-### Windows
+### Windows on Arm {#windows}
 
-Chromium is available as a native ARM64 application for Windows on Arm. 
+1. Open the [ungoogled-chromium downloads page](https://chromiumbuilds.org/builds/ungoogled-chromium/).
+2. Under **Windows · ARM64**, select **Installer**. The installer comes from the ungoogled-chromium Windows project's GitHub releases. Its filename ends in `_installer_arm64.exe`.
+3. Run the downloaded installer, then open the browser from the Start menu.
 
-1. Visit the [Chromium download page](https://www.chromium.org/getting-involved/download-chromium/) for the current releases. 
-
-2. Click on **Installer** for the version you want to use.
-
-3. Run the downloaded `mini_installer.exe`
-
-The install is silent, so you will not see anything, but Chromium will be installed. 
-
-4. Find and start Chromium from the applications menu
-
-{{% notice Automatic updates %}}
-Chromium on Windows on Arm does not update itself, so you need to update manually to get new versions.
+{{% notice Updates %}}
+To update this installation, download and run a newer ARM64 installer.
 {{% /notice %}}
 
 {{% notice Video playback %}}

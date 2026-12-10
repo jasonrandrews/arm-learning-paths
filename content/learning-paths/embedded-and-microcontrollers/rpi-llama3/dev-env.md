@@ -6,7 +6,7 @@ weight: 2
 ### FIXED, DO NOT MODIFY
 layout: learningpathall
 ---
-The rise of Large Language Models (LLMs) reshapes the landscape of what is possible. *Transformer networks* are known for their ability to generate coherent responses to complex strings of text. A known collection of LLMs is [Llama](https://llama.meta.com/). It successfully generates text so contextually-accurate that it can, at times, be indistinguishable from a real human.
+The rise of Large Language Models (LLMs) reshapes the landscape of what is possible. *Transformer networks* are known for their ability to generate coherent responses to complex strings of text. A known collection of LLMs is [Llama](https://dev.meta.ai/llama). It successfully generates text so contextually-accurate that it can, at times, be indistinguishable from a real human.
 
 In this Learning Path, you will prepare an LLM for edge deployment on the Raspberry Pi 5. A Docker container with Raspberry Pi OS is used to build the binaries needed to deploy the model on the actual device.
 

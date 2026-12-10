@@ -20,7 +20,7 @@ prerequisites:
     - Android Debug Bridge (adb) installed. Follow the steps in [adb](https://developer.android.com/tools/adb) to install Android SDK Platform Tools
     - Java 17 JDK. Follow the steps in [Java SE 17 Archive Downloads](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html) to download and install JDK for your host
     - Python 3.10 or later
-    - A [Hugging Face](https://huggingface.co/) account with access to Meta Llama models
+    - A Hugging Face account with access to [Meta's Llama 3.2 1B Instruct model](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct)
 
 # START generated_summary_faq
 

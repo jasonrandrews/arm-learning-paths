@@ -26,6 +26,7 @@ prerequisites:
     - An Android smartphone with the i8mm feature and 16GB of RAM.
     - Basic understanding of machine learning and deep learning. 
     - Familiarity with deep learning frameworks such as PyTorch and Hugging Face Transformers. 
+    - A Hugging Face account with access to [Meta's Llama 3.2 1B Instruct model](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct).
 author: Parichay Das
 
 generate_summary_faq: true

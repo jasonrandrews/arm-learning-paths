@@ -40,5 +40,5 @@ source venv/bin/activate
 Install the required python dependencies:
 
 ```shell
-pip install --upgrade pymilvus openai requests langchain-huggingface huggingface_hub tqdm
+pip install --upgrade pymilvus openai requests langchain-huggingface "huggingface_hub>=0.34" tqdm
 ```

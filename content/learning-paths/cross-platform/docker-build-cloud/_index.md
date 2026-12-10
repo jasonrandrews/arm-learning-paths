@@ -14,7 +14,7 @@ learning_objectives:
 prerequisites:
     - A computer with Docker installed. This can be Windows, macOS, or Linux. Any architecture can be used. 
     - A GitHub account
-    - A Docker Hub account
+    - A Docker Hub account with Docker Build Cloud access through Docker Pro, Team, Business, or the seven-day Docker Personal trial
 
 # START generated_summary_faq
 generated_summary_faq:

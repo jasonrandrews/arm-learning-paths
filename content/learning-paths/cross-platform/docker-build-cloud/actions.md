@@ -22,14 +22,14 @@ To get started, create a new GitHub repository in your GitHub account. There are
 
 To run GitHub Actions, you will need secrets for your Docker Hub username and Personal Access Token (PAT). This enables you to automate the login to your Docker Hub account. 
 
-You will also need a secret for the Docker Organization. If you don't have an organization, use your Docker ID for this secret.
+You also need the Docker Hub namespace that owns the cloud builder. For a personal builder, use your Docker ID.
 
 Access the secrets from the `Settings` tab on your repository. Expand the `Secrets and variables` on the left side and click `Actions`.
 
 Add three secrets using the `New repository secret` button:
 - `DOCKER_USER` with your Docker ID
-- `DOCKER_PAT` with your Personal Access Token 
-- `DOCKER_ORG` with your Docker Organization (this can be your Docker ID if you are not in an organization)
+- `DOCKER_PAT` with your Personal Access Token with write access to the image repository
+- `DOCKER_ORG` with the Docker Hub namespace that owns your cloud builder
 
 ![Screenshot of GitHub repository Settings page showing the Secrets and variables section under Actions, with three repository secrets listed: DOCKER_USER, DOCKER_PAT, and DOCKER_ORG#center](_images/secrets.png)
 
@@ -48,7 +48,7 @@ CMD echo -n "Architecture is " && uname -m
 
 You can do this in the browser using the `Add file` button to create a new file or upload the file from your computer. You can also use `git` from the command line.
 
-Next, add the `build.yml` file below to the `.github/workflows` directory in your repository: 
+Add this workflow as `.github/workflows/build.yml`. If you named your cloud builder something other than `cloud-builder1`, update the `endpoint` value to match.
 
 ```yml
 name: image-build
@@ -67,27 +67,25 @@ jobs:
         with:
           username: ${{ secrets.DOCKER_USER }}
           password: ${{ secrets.DOCKER_PAT }}
-      - name: Set up Docker buildx with cloud support
-        uses: docker/setup-buildx-action@v3
+      - name: Set up Docker Buildx with cloud support
+        id: builder
+        uses: docker/setup-buildx-action@v4
         with:
-          version: "lab:latest"
           driver: cloud
-          endpoint: "${{ secrets.DOCKER_ORG }}/arm-cloud-builder1"
-          install: true
+          endpoint: "${{ secrets.DOCKER_ORG }}/cloud-builder1"
       - name: Build and push
-        run: |
-            docker buildx build --platform linux/arm64,linux/amd64 --tag $USER/cloud-build-test --push .
         env:
-           USER: ${{ secrets.DOCKER_USER }}
+          CLOUD_BUILDER: ${{ steps.builder.outputs.name }}
+          IMAGE_NAME: ${{ secrets.DOCKER_USER }}/cloud-build-test
+        run: |
+          docker buildx build --builder "$CLOUD_BUILDER" --platform linux/arm64,linux/amd64 --tag "$IMAGE_NAME" --push .
 ```
 
 ## Test the GitHub Action
 
 When the two files and the three secrets are added to the repository, you are ready to try to run the action.
 
-{{% notice Note %}}
-If you are using Docker Personal or Docker Pro, remove one of the platform values because these subscriptions do not support multiple architectures. For example, remove `linux/amd64` from the `--platform` list and build the `linux/arm64` image only. 
-{{% /notice %}}
+Use the cloud builder you connected in the previous section. If you are using the Docker Personal trial, run the workflow while your trial is active.
 
 To run the action, navigate to the `Actions` tab in your repository. 
 

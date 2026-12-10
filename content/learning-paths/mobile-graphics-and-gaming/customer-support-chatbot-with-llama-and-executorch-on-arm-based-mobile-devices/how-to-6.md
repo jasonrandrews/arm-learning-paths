@@ -50,7 +50,7 @@ If they are not present, copy them:
 ```bash
 adb shell mkdir -p /data/local/tmp/llama
 adb push llama3_1B_kv_sdpa_xnn_qe_4_64_1024_embedding_4bit.pte /data/local/tmp/llama/
-adb push $HOME/.llama/checkpoints/Llama3.2-1B-Instruct/tokenizer.model /data/local/tmp/llama/
+adb push "$HOME/.llama/checkpoints/Llama3.2-1B-Instruct/original/tokenizer.model" /data/local/tmp/llama/
 ```
 
 ### Option 2: Using Android Studio

@@ -43,7 +43,7 @@ You can find a curated list of example Topo Projects using the `topo projects` c
 topo projects --target user@my-target
 ```
 
-Alternatively, you can find Topo Projects in the [Topo Catalog](https://github.com/arm/topo-project-catalog/tree/main/data).
+To browse the catalog without running Topo, open the [latest Topo Catalog release](https://github.com/arm/topo-project-catalog/releases/latest) and download `catalog.json` from **Assets**.
 
 To propose adding a Topo Project to the catalog, validate it against the [Topo Project specification](https://github.com/arm/topo/tree/main/docs/project-specification), then open a pull request in the [Topo Project Catalog](https://github.com/arm/topo-project-catalog) repository to update [`data/github_sources.json`](https://github.com/arm/topo-project-catalog/blob/main/data/github_sources.json).
 

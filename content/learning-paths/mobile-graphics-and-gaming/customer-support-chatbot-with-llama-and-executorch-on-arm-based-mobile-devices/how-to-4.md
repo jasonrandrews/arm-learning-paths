@@ -8,36 +8,31 @@ layout: learningpathall
 
 ## Download and export the Llama 3.2 1B model
 
-To get started with Llama 3, obtain the pre-trained parameters by visiting [Meta's Llama Downloads](https://dev.meta.ai/) page. Request access by providing your details, then read and accept the Responsible Use Guide. After approval, you receive a license and a download link valid for 24 hours. The Llama 3.2 1B Instruct model is used in this Learning Path, but the same instructions apply to other variants with minimal modification.
+Sign in to Hugging Face and request access to [Meta's Llama 3.2 1B Instruct model](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct). Review the terms on the model page. Once you have access, create a [Hugging Face read token](https://huggingface.co/settings/tokens) using the same account.
 
-Install the `llama-stack` package from `pip`:
-
-```bash
-pip install llama-stack
-```
-
-Run the command to download, and paste the download link from the email when prompted:
+From your active ExecuTorch Python environment, install the Hugging Face CLI and enter your token when prompted:
 
 ```bash
-llama model download --source meta --model-id Llama3.2-1B-Instruct
+python -m pip install "huggingface_hub>=0.34"
+hf auth login
 ```
 
-When the download finishes, the installation path prints:
+Download the original checkpoint, model parameters, and tokenizer:
+
+```bash
+hf download meta-llama/Llama-3.2-1B-Instruct \
+    original/consolidated.00.pth original/params.json original/tokenizer.model \
+    --local-dir "$HOME/.llama/checkpoints/Llama3.2-1B-Instruct"
+```
+
+Confirm that the three files are in the `original` subdirectory:
+
+```bash
+ls "$HOME/.llama/checkpoints/Llama3.2-1B-Instruct/original"
+```
 
 ```output
-Successfully downloaded model to /<path-to-home>/.llama/checkpoints/Llama3.2-1B-Instruct
-```
-
-Verify by listing the downloaded files:
-
-```bash
-ls $HOME/.llama/checkpoints/Llama3.2-1B-Instruct
-```
-
-The output is similar to:
-
-```output
-checklist.chk    consolidated.00.pth    params.json    tokenizer.model
+consolidated.00.pth  params.json  tokenizer.model
 ```
 
 {{% notice Working Directory %}}
@@ -50,8 +45,8 @@ Export the model and generate a `.pte` file. Run the Python command below to exp
 
 ```bash
 python3 -m examples.models.llama.export_llama \
---checkpoint $HOME/.llama/checkpoints/Llama3.2-1B-Instruct/consolidated.00.pth \
---params $HOME/.llama/checkpoints/Llama3.2-1B-Instruct/params.json \
+--checkpoint "$HOME/.llama/checkpoints/Llama3.2-1B-Instruct/original/consolidated.00.pth" \
+--params "$HOME/.llama/checkpoints/Llama3.2-1B-Instruct/original/params.json" \
 -kv --use_sdpa_with_kv_cache -X --xnnpack-extended-ops -qmode 8da4w \
 --group_size 64 -d fp32 \
 --metadata '{"get_bos_id":128000, "get_eos_ids":[128009, 128001, 128006, 128007]}' \

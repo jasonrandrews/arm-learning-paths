@@ -55,8 +55,8 @@ generated_summary_faq:
       floating-point values. The example reports a dimension of `384`.
   - question: What do I need before I can use the Llama 3.1 model with llama.cpp?
     answer: >-
-      Request access to Llama 3.1 through the Llama website. After you receive access, follow the
-      instructions to host the model with llama.cpp on your Arm-based server.
+      Review the Llama 3.1 Community License Agreement, then download the Dolphin GGUF file
+      from Hugging Face and serve it with llama.cpp on your Arm-based server.
 # END generated_summary_faq
 
 author: Chen Zhang

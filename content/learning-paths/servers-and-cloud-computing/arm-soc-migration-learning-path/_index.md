@@ -101,7 +101,7 @@ tools_software_languages:
 further_reading:
     - resource:
         title: Kiro Arm SoC Migration Power Documentation
-        link: https://kiro.dev/powers/
+        link: https://github.com/kirodotdev/powers/blob/main/arm-soc-migration/POWER.md
         type: documentation
     - resource:
         title: AWS Graviton Technical Guide
@@ -116,7 +116,7 @@ further_reading:
         link: https://developer.arm.com/documentation
         type: documentation
     - resource:
-        title: BCM2712 Peripherals Datasheet
+        title: BCM2712 processor overview
         link: https://www.raspberrypi.com/documentation/computers/processors.html#bcm2712
         type: documentation
 

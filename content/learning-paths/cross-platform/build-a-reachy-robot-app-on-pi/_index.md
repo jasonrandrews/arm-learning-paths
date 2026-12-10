@@ -105,7 +105,7 @@ further_reading:
         type: blog
     - resource:
         title: Reachy Mini Python SDK documentation
-        link: https://pollen-robotics.github.io/reachy_mini/
+        link: https://huggingface.co/docs/reachy_mini/en/SDK/python-sdk
         type: documentation
     - resource:
         title: Reachy Mini project examples

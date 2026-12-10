@@ -11,13 +11,13 @@ The instructions in this Learning Path are for any Arm server running Ubuntu 24.
 
 ## Overview
 
-Arm CPUs are widely used in traditional ML and AI use cases. In this Learning Path, you learn how to run generative AI inference-based use cases like a LLM chatbot on Arm-based CPUs. You do this by deploying the [Llama-3.1-8B model](https://huggingface.co/cognitivecomputations/dolphin-2.9.4-llama3.1-8b-gguf) on your Arm-based CPU using `llama.cpp`. 
+Arm CPUs are widely used in traditional ML and AI use cases. In this Learning Path, you learn how to run generative AI inference-based use cases like a LLM chatbot on Arm-based CPUs. You do this by deploying the [Dolphin 2.9.4 model based on Llama 3.1 8B](https://huggingface.co/dphn/dolphin-2.9.4-llama3.1-8b-gguf) on your Arm-based CPU using `llama.cpp`.
 
 [llama.cpp](https://github.com/ggerganov/llama.cpp) is an open source C/C++ project developed by Georgi Gerganov that enables efficient LLM inference on a variety of hardware - both locally, and in the cloud. 
 
 ## About the Llama 3.1 model and GGUF model format
 
-The [Llama-3.1-8B model](https://huggingface.co/cognitivecomputations/dolphin-2.9.4-llama3.1-8b-gguf) from Meta belongs to the Llama 3.1 model family and is free to use for research and commercial purposes. Before you use the model, visit the Llama [website](https://dev.meta.ai/) and fill in the form to request access.
+This example uses [Dolphin 2.9.4 in GGUF format](https://huggingface.co/dphn/dolphin-2.9.4-llama3.1-8b-gguf), a fine-tuned model based on Llama 3.1 8B. Review the [Llama 3.1 Community License Agreement](https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/LICENSE) before using the model.
 
 
 The [Meta Llama 3.1 collection of models](https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md) perform general natural language processing (NLP) tasks such as text generation.
@@ -106,11 +106,9 @@ general:
 
 There are a few different ways you can download the Meta Llama-3.1 8B model. In this Learning Path, you download the model from Hugging Face.
 
-{{% notice Note %}} Use of Llama 3.1 8B model is governed by the Meta license. Before you proceed to download the model, please visit the Llama [website](https://dev.meta.ai/) and fill in the form. {{% /notice %}}
-
 [Hugging Face](https://huggingface.co/) is an open source AI community where you can host your own AI models, train them and collaborate with others in the community. You can browse through the thousands of models that are available for a variety of use cases like NLP, audio, and computer vision.
 
-The `huggingface_hub` library provides APIs and tools that let you easily download and fine-tune pre-trained models. You will use `huggingface-cli` to download the [Llama-3.1 8B model](https://huggingface.co/cognitivecomputations/dolphin-2.9.4-llama3.1-8b-gguf).
+Use the `hf` command from the `huggingface_hub` package to download the Dolphin GGUF file.
 
 Install the required Python packages:
 
@@ -130,13 +128,13 @@ Your terminal prompt now has the `(venv)` prefix indicating the virtual environm
 Install the `huggingface_hub` python library using `pip`:
 
 ```bash
-pip install huggingface_hub
+pip install "huggingface_hub>=0.34"
 ```
 
-You can now download the model using the huggingface cli:
+Download the Dolphin GGUF file into the current directory:
 
 ```bash
-huggingface-cli download cognitivecomputations/dolphin-2.9.4-llama3.1-8b-gguf dolphin-2.9.4-llama3.1-8b-Q4_0.gguf --local-dir . --local-dir-use-symlinks False
+hf download dphn/dolphin-2.9.4-llama3.1-8b-gguf dolphin-2.9.4-llama3.1-8b-Q4_0.gguf --local-dir .
 ```
 Before you proceed and run this model, take a quick look at what `Q4_0` in the model name denotes.
 

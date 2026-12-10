@@ -20,7 +20,9 @@ Compare the routes before you choose where to start. NFRU, NSS, and NSSD target 
 | NSSD | Reconstruct advanced lighting from low-resolution, noisy rendering | Early Access exploration with Arm, not a public product or plugin | A ray-traced lighting use case and a team prepared to explore the technology with Arm | NSSD operates in screen space on scene color after ray-traced lighting. It isn't a general denoiser for arbitrary noisy inputs. | [Apply to the Arm Neural Technology Early Access Program](https://developer.arm.com/mobile-graphics-and-gaming/neural-technology/early-access-program). |
 | Custom model work | Address a quality or performance gap that the published model doesn't meet | Model Gym workflows for NSS and NFRU models | A reproducible gap, fixed training and evaluation data, and capacity for model work | Start with the published model. Customize only for a measured reason. | Start with [Neural Graphics Model Gym](https://github.com/arm/neural-graphics-model-gym). |
 
-Unreal Engine 4.27 provides only NSS and uses Neural Graphics SDK v1.0.1. Unreal Engine 5.4 and 5.6 provide NSS and NFRU through public release v1.1.0. The Unreal Engine 5.5 plugin is deprecated and isn't included in the current release. Follow the version-specific setup instructions for [Unreal Engine 4.27](https://github.com/arm/neural-graphics-for-unreal/blob/ue4.27/README.md), [Unreal Engine 5.4](https://github.com/arm/neural-graphics-for-unreal/blob/ue5/README.md), or [Unreal Engine 5.6](https://github.com/arm/neural-graphics-for-unreal/blob/ue5/README.md).
+The [Unreal Engine 4.27 plugin](https://github.com/arm/neural-graphics-for-unreal/blob/ue4.27/README.md) supports NSS. Use the SDK revision pinned by that branch.
+
+For Unreal Engine 5.4 or 5.6, use the [shared Unreal Engine 5 plugin guide](https://github.com/arm/neural-graphics-for-unreal/blob/ue5/README.md). It documents plugin and SDK v1.1.1, which support NSS and NFRU. If you use the mobile renderer with Unreal Engine 5.4, follow the [mobile renderer patch instructions](https://github.com/arm/neural-graphics-for-unreal/blob/ue5/README.md#mobile-renderer).
 
 ## Lead with NFRU
 

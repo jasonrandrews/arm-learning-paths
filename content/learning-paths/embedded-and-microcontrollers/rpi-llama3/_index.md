@@ -17,6 +17,7 @@ learning_objectives:
 prerequisites:
     - An Arm Linux machine or an [Arm cloud instance](/learning-paths/servers-and-cloud-computing/csp/).
     - A Raspberry Pi 5.
+    - A Hugging Face account with access to [Meta's Llama 3.1 8B model](https://huggingface.co/meta-llama/Llama-3.1-8B).
 
 # START generated_summary_faq
 generated_summary_faq:

@@ -48,4 +48,4 @@ Use the topo-project-bootstrap skill to convert this repository into a Topo Proj
 
 You've now learned how you can install and use Agent Skills to help author Topo Projects.
 
-You can now create, modify, and deploy Topo Projects to Arm-based Linux targets. To find more projects to clone and modify, explore the [Topo Catalog](https://github.com/arm/topo-project-catalog/tree/main/data).
+You can now create, modify, and deploy Topo Projects to Arm-based Linux targets. To find more projects to clone and modify, open the [latest Topo Catalog release](https://github.com/arm/topo-project-catalog/releases/latest) and download `catalog.json` from **Assets**.

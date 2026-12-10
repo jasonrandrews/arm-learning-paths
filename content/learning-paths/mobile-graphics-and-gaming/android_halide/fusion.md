@@ -504,7 +504,15 @@ Fusion isn’t always best. You’ll want to materialize an intermediate (comput
 * You need a natural stage to apply parallelization or tiling.
 
 ## Profiling
-The fastest way to check whether fusion helps is to measure it. The demo prints timing and throughput per frame, but Halide also includes a built-in profiler that reports per-stage runtimes. To learn how to enable and interpret the profiler, see the official [Halide profiling tutorial](https://github.com/halide/Halide/blob/main/tutorial/lesson_21_auto_scheduler_generate.cpp).
+Use the demo's timing and throughput output to compare schedules. For a closer look at where the pipeline spends time, rerun the same binary with Halide 19's JIT profiler enabled.
+
+```bash
+HL_JIT_TARGET=host-profile ./camera-capture-fusion
+```
+
+Halide prints a report after each frame's `realize()` call. Read the total pipeline time and the time attributed to each reported function. An inlined stage can be counted under the function that uses it. See the [Halide 19 profiler report format](https://github.com/halide/Halide/blob/v19.0.0/src/Profiling.h) for details.
+
+Run the demo again without the profiling flag when you compare throughput. The profiler takes samples and prints reports inside the timed call.
 
 ## Summary
 

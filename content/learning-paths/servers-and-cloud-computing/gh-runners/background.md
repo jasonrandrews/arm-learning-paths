@@ -12,8 +12,8 @@ In this Learning Path, you will learn how to automate an MLOps workflow using Ar
 
 You will perform the following tasks:
 - Train and test a neural network model with PyTorch.
-- Compare the model inference time using two different PyTorch backends.
-- Containerize the model and save it to DockerHub.
+- Compare model inference time with oneDNN enabled and disabled.
+- Containerize the model and save it to Docker Hub.
 - Deploy the container image and use API calls to access the model.
 
 ## GitHub Actions
@@ -48,17 +48,9 @@ Arm-hosted GitHub runners enable you to:
 
 Additionally, the Arm-hosted runners are preloaded with essential tools, which makes it easier for to develop and test your applications.
 
-Arm-hosted runners are available for Linux and Windows. This Learning Path uses Linux.
+Use the standard Linux Arm64 runner label `ubuntu-24.04-arm` in your workflow's `runs-on` field. GitHub provides standard Arm64 runners for public repositories. See the [GitHub-hosted runners reference](https://docs.github.com/en/actions/reference/runners/github-hosted-runners) for availability and limits.
 
-{{% notice Note %}}
-You must have a Team or Enterprise Cloud plan to use Arm-hosted runners.
-{{% /notice %}}
-
-Getting started with Arm-hosted GitHub runners is straightforward. Follow the steps in [Create a new Arm-hosted runner](/learning-paths/cross-platform/github-arm-runners/runner/#how-can-i-create-an-arm-hosted-runner) to create a runner in your organization.
-
-Once you have created the runner, use the `runs-on` syntax in your GitHub Actions workflow file to execute the workflow on Arm. 
-
-Below is an example workflow that executes on an Arm-hosted runner named `ubuntu-22.04-arm-os`:
+This example runs a job on the standard Arm64 runner.
 
 ```yaml
 name: Example workflow
@@ -67,12 +59,13 @@ on:
 jobs:
   example-job:
     name: Example Job
-    runs-on: ubuntu-22.04-arm-os # Custom ARM64 runner
+    runs-on: ubuntu-24.04-arm
     steps:
-      - name: Example step
-        run: echo "This line runs on Arm!"
+      - name: Check the architecture
+        run: uname -m
 ```
 
+The architecture check prints `aarch64`.
 
 ## Machine Learning Operations (MLOps)
 
@@ -92,6 +85,6 @@ This Learning Path explains how to train and test a PyTorch model to perform tra
 
 You will learn how to use the GTSRB dataset to train the model. The dataset is free to use under the [Creative Commons](https://creativecommons.org/publicdomain/zero/1.0/) license. It contains thousands of images of traffic signs found in Germany. It has become a well-known resource to showcase ML applications. 
 
-The GTSRB dataset is also effective for comparing the performance and accuracy of both different models, and different PyTorch backends. 
+The GTSRB dataset is also effective for measuring model accuracy and comparing inference performance.
 
 Continue to the next section to learn how to set up an end-to-end MLOps workflow using Arm-hosted GitHub runners.

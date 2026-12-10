@@ -96,8 +96,8 @@ further_reading:
         link: https://isaac-sim.github.io/IsaacLab/v2.3.2/index.html
         type: documentation
     - resource:
-        title: Isaac Lab 3.0 Beta 2 Documentation
-        link: https://isaac-sim.github.io/IsaacLab/main/index.html
+        title: Isaac Lab v3.0.0-beta2.patch1 installation guide
+        link: https://github.com/isaac-sim/IsaacLab/blob/v3.0.0-beta2.patch1/docs/source/setup/installation/index.rst
         type: documentation
     - resource:
         title: Isaac Sim and Isaac Lab learning path

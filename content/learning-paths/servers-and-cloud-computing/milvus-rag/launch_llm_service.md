@@ -10,7 +10,7 @@ layout: learningpathall
 
 In this section, you will build and run the `llama.cpp` server program using an OpenAI-compatible API on your AWS Arm-based server instance.
 
-The [Llama-3.1-8B model](https://huggingface.co/cognitivecomputations/dolphin-2.9.4-llama3.1-8b-gguf) from Meta belongs to the Llama 3.1 model family and is free to use for research and commercial purposes. Before you use the model, visit the Llama [website](https://dev.meta.ai/) and fill in the form to request access.
+This example uses [Dolphin 2.9.4 in GGUF format](https://huggingface.co/dphn/dolphin-2.9.4-llama3.1-8b-gguf), a fine-tuned model based on Llama 3.1 8B. Review the [Llama 3.1 Community License Agreement](https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/LICENSE) before using the model.
 
 [Llama.cpp](https://github.com/ggerganov/llama.cpp) is an open-source C/C++ project that enables efficient LLM inference on a variety of hardware - both locally, and in the cloud. You can conveniently host a Llama 3.1 model using `llama.cpp`.
 
@@ -60,10 +60,10 @@ example usage:
 ```
 
 
-You can now download the model using the huggingface cli:
+Download the Dolphin GGUF file into the current directory:
 
 ```bash
-huggingface-cli download cognitivecomputations/dolphin-2.9.4-llama3.1-8b-gguf dolphin-2.9.4-llama3.1-8b-Q4_0.gguf --local-dir . --local-dir-use-symlinks False
+hf download dphn/dolphin-2.9.4-llama3.1-8b-gguf dolphin-2.9.4-llama3.1-8b-Q4_0.gguf --local-dir .
 ```
 The GGUF model format, introduced by the Llama.cpp team, uses compression and quantization to reduce weight precision to 4-bit integers, significantly decreasing computational and memory demands and making Arm CPUs effective for LLM inference.
 

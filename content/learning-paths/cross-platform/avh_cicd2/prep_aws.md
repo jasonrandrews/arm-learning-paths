@@ -18,7 +18,7 @@ Fork the example into your GitHub repository from:
 https://github.com/ARM-software/AVH-GetStarted/fork
 ```
 
-Additional documentation is available which covers the [example](https://arm-software.github.io/AVH/main/examples/html/GetStarted.html) and the [CI workflow](https://arm-software.github.io/AVH/).
+The example repository contains the [AWS CloudFormation setup](https://github.com/ARM-software/AVH-GetStarted/tree/main/infrastructure/cloudformation) and the [example GitHub Actions workflow](https://github.com/ARM-software/AVH-GetStarted/blob/main/.github/workflows/basic.yml).
 
 
 ## CloudFormation stack {#steps}

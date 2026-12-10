@@ -49,6 +49,6 @@ Legacy product versions do not support UBL licensing and use FlexLM [floating li
 
 [`3`] Some functionality of Arm Socrates requires an appropriate [Arm IP license](https://developer.arm.com/documentation/101400/010710/Setting-up-licensing/Required-licenses), which may also require a [floating license](./flexnet) to be setup.
 
-## User-based Licensing Video Tutorials
+## User-based licensing resources
 
-In addition to the set up and install instructions below, a collection of video tutorials are available on [Arm Developer](https://support.arm.com/user-based-licensing).
+For setup and administration guides for the Cloud License Server and Local License Server, see [Arm Support's user-based licensing resources](https://support.arm.com/user-based-licensing).

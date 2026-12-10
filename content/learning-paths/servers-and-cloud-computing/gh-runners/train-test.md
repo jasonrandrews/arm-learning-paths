@@ -8,22 +8,7 @@ layout: learningpathall
 
 ## Fork the example repository
 
-In this section, you will fork the example GitHub repository containing the project code.
-
-Get started by forking the example repository. In a web browser, navigate to the repository at:
-
-```bash
-https://github.com/Arm-Labs/gh_armrunner_mlops_gtsrb
-```
-Fork the repository, using the **Fork** button:
-
-![#fork](images/fork.png)
-
-Create a fork within a GitHub Organization or Team where you have access to Arm-hosted GitHub runners. 
-
-{{% notice Note %}}
-If a repository with the same name `gh_armrunner_mlops_gtsrb` already exists in your Organization or Team, you can modify the repository name to make it unique.
-{{% /notice %}}
+Fork the [GTSRB MLOps example repository](https://github.com/jasonrandrews/gh_armrunner_mlops_gtsrb) into your GitHub account. Keep the fork public to use GitHub's standard public Arm64 runner. Enable GitHub Actions on the fork if prompted.
 
 ## Learn about model training and testing
 
@@ -149,7 +134,7 @@ Here is the code to load the model and the test data:
 model_path = args.model if args.model else './models/traffic_sign_net.pth'
 
 model = TrafficSignNet()
-model.load_state_dict(torch.load(model_path))
+model.load_state_dict(torch.load(model_path, map_location="cpu", weights_only=True))
 model.eval()
 
 transform = transforms.Compose([
@@ -164,29 +149,18 @@ test_loader = DataLoader(test_set, batch_size=64, shuffle=False)
 
 #### Testing loop and profiling results
 
-The testing loop passes each batch of test data through the model and compares predictions to the actual labels to calculate accuracy. 
-
-The accuracy is calculated as a percentage of correctly classified images. Both the accuracy and PyTorch profiler reports are printed at the end of the script.
-
-Here is the testing loop with profiling:
+The test script compares predicted classes with the known labels across the GTSRB test split. It reports the percentage of correct predictions.
 
 ```python
 correct = 0
 total = 0
-with torch.no_grad():
-    for data in test_loader:
-        images, labels = data
-        with profile(activities=[ProfilerActivity.CPU], record_shapes=True) as prof:
-            with record_function("model_inference"):
-                outputs = model(images)
-        _, predicted = torch.max(outputs.data, 1)
+with torch.inference_mode():
+    for images, labels in test_loader:
+        outputs = model(images)
+        correct += (outputs.argmax(dim=1) == labels).sum().item()
         total += labels.size(0)
-        correct += (predicted == labels).sum().item()
 
-print(f'Accuracy of the model on the test images: {100 * correct / total:.2f}%')
-print(prof.key_averages().table(sort_by="cpu_time_total", row_limit=10))
+print(f"Accuracy of the model on the test images: {100 * correct / total:.2f}%")
 ```
 
-You now have a good overview of the code for training and testing the model on the GTSRB dataset using PyTorch. 
-
-In the next section, you will learn how to use GitHub Actions workflows to run the training and testing scripts on an Arm-hosted GitHub runner.
+The script then benchmarks one batch with oneDNN enabled and disabled and prints a profiler table for each setting. You'll run training and testing through GitHub Actions in the next section.

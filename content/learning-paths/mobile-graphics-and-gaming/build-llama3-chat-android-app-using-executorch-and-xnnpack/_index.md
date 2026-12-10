@@ -20,6 +20,7 @@ prerequisites:
     - Android Debug Bridge (adb) installed on your device. Follow the steps in [adb](https://developer.android.com/tools/adb)  to install Android SDK Platform Tools. The adb tool is included in this package.
     - Java 17 JDK. Follow the steps in [Java 17 JDK](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html) to download and install JDK for host.
     - Python 3.10.
+    - A Hugging Face account with access to [Meta's Llama 3.2 1B Instruct model](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct).
 
 # START generated_summary_faq
 
@@ -49,9 +50,9 @@ generated_summary_faq:
       environment. You need only one environment.
   - question: How do I obtain and prepare the Llama 3.2 1B Instruct model for ExecuTorch?
     answer: >-
-      Request access on Meta’s Llama Downloads page and use
-      the time-limited download link you receive. Install the `llama-stack` package from `pip`, then
-      run the provided command to download the model using your download link.
+      Request access to Meta's Llama 3.2 1B Instruct model on Hugging Face. After you receive access,
+      use the Hugging Face CLI to download the original checkpoint, model parameters, and tokenizer.
+      Then use ExecuTorch to export the checkpoint as a `.pte` file.
   - question: How do I know my Android NDK is set correctly before cross-compiling?
     answer: >-
       Set the `ANDROID_NDK` environment variable to your NDK path. Confirm that `$ANDROID_NDK/build/cmake/android.toolchain.cmake`

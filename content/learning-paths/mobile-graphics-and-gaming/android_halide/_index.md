@@ -99,8 +99,8 @@ further_reading:
         link: https://github.com/halide/Halide
         type: repository  
     - resource:
-        title: Halide Tutorials
-        link: https://halide-lang.org/docs/
+        title: Halide tutorials
+        link: https://halide-lang.org/docs/tutorial/index.html
         type: website
 
 ### FIXED, DO NOT MODIFY

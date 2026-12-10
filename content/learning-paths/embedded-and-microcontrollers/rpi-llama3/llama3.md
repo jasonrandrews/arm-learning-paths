@@ -24,32 +24,32 @@ The next steps explain how to compile and run the Llama 3 model.
 
 ## Download and export the Llama 3 8B model
 
-To get started with Llama 3, you can obtain the pre-trained parameters by visiting [Meta's Llama Downloads](https://dev.meta.ai/) page.
+Sign in to Hugging Face and request access to [Meta's Llama 3.1 8B model](https://huggingface.co/meta-llama/Llama-3.1-8B). Review the terms on the model page. Once you have access, create a [Hugging Face read token](https://huggingface.co/settings/tokens) using the same account.
 
-Request access by filling out your details, and read through and accept the Responsible Use Guide. This grants you a license and a download link that is valid for 24 hours. The Llama 3 8B model is used for this part, but the same instructions apply for other models.
-
-Use the `llama-stack` library to download the model after having the license granted.
+From the active ExecuTorch Python environment in the container, install the Hugging Face CLI and enter your token when prompted:
 
 ```bash
-pip install llama-stack
-llama model download --source meta --model-id meta-llama/Llama-3.1-8B
+python -m pip install "huggingface_hub>=0.34"
+hf auth login
 ```
 
-When the download is finished, you can list the files in the new directory:
+Download the original checkpoint, model parameters, and tokenizer:
 
 ```bash
-ls /home/pi/.llama/checkpoints/Llama3.1-8B
+hf download meta-llama/Llama-3.1-8B \
+    original/consolidated.00.pth original/params.json original/tokenizer.model \
+    --local-dir "$HOME/.llama/checkpoints/Llama3.1-8B"
 ```
 
-The output is:
+Confirm that the three files are in the `original` subdirectory:
+
+```bash
+ls "$HOME/.llama/checkpoints/Llama3.1-8B/original"
+```
 
 ```output
 consolidated.00.pth  params.json  tokenizer.model
 ```
-
-{{% notice Note %}}
-If you encounter the error "Sorry, we could not process your request at this moment", it might mean you have initiated two license processes simultaneously. Try modifying the affiliation field to work around it.
-{{% /notice %}}
 
 ## Compile the model file
 
@@ -60,13 +60,13 @@ If you've followed the tutorial, you should be in the `executorch` base director
 Run the Python command below to create the model file, `llama3_kv_sdpa_xnn_qe_4_32.pte`.
 
 ```bash
-python -m examples.models.llama.export_llama --checkpoint /home/pi/.llama/checkpoints/Llama3.1-8B/consolidated.00.pth \
--p /home/pi/.llama/checkpoints/Llama3.1-8B/params.json -kv --use_sdpa_with_kv_cache -X -qmode 8da4w \
+python -m examples.models.llama.export_llama --checkpoint "$HOME/.llama/checkpoints/Llama3.1-8B/original/consolidated.00.pth" \
+-p "$HOME/.llama/checkpoints/Llama3.1-8B/original/params.json" -kv --use_sdpa_with_kv_cache -X -qmode 8da4w \
 --group_size 128 -d fp32 --metadata '{"get_bos_id":128000, "get_eos_id":128001}' \
 --embedding-quantize 4,32 --output_name="llama3_kv_sdpa_xnn_qe_4_32.pte"
 ```
 
-Where `consolidated.00.pth` and `params.json` are the paths to the downloaded model files, found in `/home/pi/.llama/checkpoints/Llama3.1-8B`.
+Where `consolidated.00.pth` and `params.json` are the paths to the downloaded model files, found in `$HOME/.llama/checkpoints/Llama3.1-8B/original`.
 
 This step takes some time and will run out of memory if you have 32 GB RAM or less.
 
@@ -121,7 +121,7 @@ Use `llama_main` to run the model with a sample prompt:
 ``` bash
 cmake-out/examples/models/llama/llama_main \
 --model_path=llama3_kv_sdpa_xnn_qe_4_32.pte \
---tokenizer_path=/home/pi/.llama/checkpoints/Llama3.1-8B/tokenizer.model \
+--tokenizer_path="$HOME/.llama/checkpoints/Llama3.1-8B/original/tokenizer.model" \
 --cpu_threads=4 \
 --prompt="Write a python script that prints the first 15 numbers in the Fibonacci series. Annotate the script with comments explaining what the code does."
 ```

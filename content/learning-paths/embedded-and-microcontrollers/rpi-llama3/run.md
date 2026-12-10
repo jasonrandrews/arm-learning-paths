@@ -31,8 +31,8 @@ Run the commands below to collect the files:
 ```bash
 mkdir llama3-files
 cp cmake-out/examples/models/llama/llama_main ./llama3-files/llama_main
-cp /home/pi/.llama/checkpoints/Llama3.1-8B/params.json ./llama3-files/params.json
-cp /home/pi/.llama/checkpoints/Llama3.1-8B/tokenizer.model ./llama3-files/tokenizer.model
+cp "$HOME/.llama/checkpoints/Llama3.1-8B/original/params.json" ./llama3-files/params.json
+cp "$HOME/.llama/checkpoints/Llama3.1-8B/original/tokenizer.model" ./llama3-files/tokenizer.model
 cp llama3_kv_sdpa_xnn_qe_4_32.pte ./llama3-files/llama3_kv_sdpa_xnn_qe_4_32.pte
 cp ./cmake-out/examples/models/llama/runner/libllama_runner.so ./llama3-files
 ```

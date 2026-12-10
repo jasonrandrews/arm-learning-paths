@@ -104,8 +104,8 @@ further_reading:
         link: https://github.com/ros2/rmw_zenoh
         type: documentation
     - resource:
-        title: Navigation2 getting started
-        link: https://docs.nav2.org/
+        title: Getting started with Nav2 on ROS 2 Jazzy
+        link: https://docs.nav2.org/jazzy/getting_started/
         type: documentation
     - resource:
         title: Gazebo Harmonic getting started

@@ -25,7 +25,7 @@ In this Learning Path, you'll learn how to apply deep learning (DL) to the OCR t
 You'll learn how to:
 - Use [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) to obtain a trained English text recognition model
 - Export the Paddle inference model 
-- Compile the Paddle inference model with [TVMC](https://tvm.apache.org/docs/) for the target device
+- Compile the Paddle inference model with [TVMC, the TVM command-line driver](https://apache.googlesource.com/tvm/+/refs/heads/v0.17.0/gallery/tutorial/tvmc_command_line_driver.py) for the target device
 - Build a text recognition application and deploy it on the [Corstone-300 FVP](https://developer.arm.com/downloads/-/arm-ecosystem-fvps) with [Arm Cortex-M55](https://www.arm.com/products/silicon-ip-cpu/cortex-m/cortex-m55).
 
 This project is a collaboration between Arm and Baidu to improve PaddlePaddle model deployment to Arm Cortex-M devices. This gives developers more choices by increasing the number of deep learning models supported on Cortex-M.
