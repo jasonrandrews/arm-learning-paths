@@ -45,7 +45,7 @@ In addition to having Docker installed, you will also need a Docker Hub account.
 {{% notice Note %}}
 You will need a credit card to use Docker Build Cloud (you don't need to pay anything to try it, but you do need to enter your credit card details).
 
-You will need a Docker subscription for Docker Team or Docker Business to build multi-architecture images. Visit [Docker Build Cloud pricing](https://www.docker.com/products/build-cloud/#pricing) for more information.
+You will need a Docker subscription for Docker Team or Docker Business to build multi-architecture images. Visit [Docker Build Cloud pricing](https://www.docker.com/pricing/) for more information.
 
 You can build single architecture images for free using a Docker Personal account and the included monthly minutes.
 {{% /notice %}}

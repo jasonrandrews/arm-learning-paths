@@ -10,7 +10,7 @@ layout: "learningpathall"
 
 ## Before you begin
 
-Download the [`armswdev/cca-learning-path:cca-simulation-v3`](https://hub.docker.com/r/armswdev/cca-learning-path:cca-simulation-v3) docker container.
+Download the [`armswdev/cca-learning-path:cca-simulation-v3`](https://hub.docker.com/r/armswdev/cca-learning-path/tags) docker container.
 
 ## Running an application in a Realm
 

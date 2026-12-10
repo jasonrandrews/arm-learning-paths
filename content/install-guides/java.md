@@ -357,7 +357,7 @@ The following commands use Apache Ant version 1.10.17. The same commands work wi
 {{% /notice %}}
 
 ```console
-wget https://downloads.apache.org/ant/binaries/apache-ant-1.10.17-bin.zip -O apache-ant-1.10.17-bin.zip
+wget https://archive.apache.org/dist/ant/binaries/apache-ant-1.10.17-bin.zip -O apache-ant-1.10.17-bin.zip
 unzip apache-ant-1.10.17-bin.zip
 sudo mv apache-ant-1.10.17 /opt/ant
 sudo ln -s /opt/ant/bin/ant /usr/local/bin/ant

@@ -13,7 +13,7 @@ learning_objectives:
 
 prerequisites:
   - A [Google Cloud Platform (GCP)](https://cloud.google.com/free) account with billing enabled
-  - Familiarity with networking concepts and [Node.js event-driven architecture](https://nodejs.org/en/docs/guides/event-loop-timers-and-nexttick)
+  - Familiarity with networking concepts and [Node.js event-driven architecture](https://nodejs.org/learn/asynchronous-work/event-loop-timers-and-nexttick)
 
 # START generated_summary_faq
 generated_summary_faq:

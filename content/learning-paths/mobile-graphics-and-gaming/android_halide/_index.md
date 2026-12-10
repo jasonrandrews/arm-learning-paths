@@ -100,7 +100,7 @@ further_reading:
         type: repository  
     - resource:
         title: Halide Tutorials
-        link: https://halide-lang.org/tutorials/
+        link: https://halide-lang.org/docs/
         type: website
 
 ### FIXED, DO NOT MODIFY

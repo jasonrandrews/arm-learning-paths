@@ -34,7 +34,7 @@ You can find all the versions and components on the [official Flink website](htt
 ```bash
 mkdir ~/flink-benchmark
 cd ~/flink-benchmark
-sudo wget https://dlcdn.apache.org/flink/flink-1.17.2/flink-1.17.2-bin-scala_2.12.tgz
+sudo wget https://archive.apache.org/dist/flink/flink-1.17.2/flink-1.17.2-bin-scala_2.12.tgz
 tar xzvf flink-1.17.2-bin-scala_2.12.tgz
 ```
 

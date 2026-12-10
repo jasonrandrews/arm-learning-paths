@@ -11,7 +11,7 @@ layout: learningpathall
 
 The [Arm AI Portal](https://developer.arm.com/ai/models) is a catalog of AI models optimized for Arm-based targets across different runtimes, use cases, and profiles. The AI Portal provides benchmarking and compatibility data, code examples, and deployment methods.
 
-You'll use [the Qwen3-TTS package](https://developer.arm.com/ai/models/hugging-face/Arm/qwen3-tts-0-6b-int8-onnx-graviton-g4/qwen3-tts-0.6b-int8--onnx-cascade-graviton-g4-onnx) from the Arm AI Portal to clone a voice on an Arm Neoverse-based machine.
+You'll use [the Qwen3-TTS package](https://huggingface.co/Arm/qwen3-tts-0-6b-int8-onnx-graviton-g4) from the Arm AI Portal to clone a voice on an Arm Neoverse-based machine.
 
 ## What you'll build
 
@@ -135,7 +135,7 @@ done
 
 ## Download the server model
 
-Open the [Qwen3-TTS ONNX package in the Arm AI Portal](https://developer.arm.com/ai/models/hugging-face/Arm/qwen3-tts-0-6b-int8-onnx-graviton-g4/qwen3-tts-0.6b-int8--onnx-cascade-graviton-g4-onnx) and inspect the model card. Select **Use this Model**, then **Open on Hugging Face** to reach the [`Arm/qwen3-tts-0-6b-int8-onnx-graviton-g4`](https://huggingface.co/Arm/qwen3-tts-0-6b-int8-onnx-graviton-g4) repository.
+Open the [Qwen3-TTS ONNX package in the Arm AI Portal](https://huggingface.co/Arm/qwen3-tts-0-6b-int8-onnx-graviton-g4) and inspect the model card. Select **Use this Model**, then **Open on Hugging Face** to reach the [`Arm/qwen3-tts-0-6b-int8-onnx-graviton-g4`](https://huggingface.co/Arm/qwen3-tts-0-6b-int8-onnx-graviton-g4) repository.
 
 Set `QWEN_MODEL_ID` to the complete repository ID and download the model:
 

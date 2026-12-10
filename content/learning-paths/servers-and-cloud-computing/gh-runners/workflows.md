@@ -16,7 +16,7 @@ GitHub Actions are defined by workflows in the `.github/workflows` directory of 
 
 The workflow at `.github/workflows/train-model.yml` automates the model training. 
 
-The training workflow uses a [PyTorch 2.3.0 Docker Image compiled with OpenBLAS from DockerHub](https://hub.docker.com/r/armswdev/pytorch-arm-neoverse) and runs the script at `scripts/train_model.py` in the container. 
+The training workflow uses a [PyTorch 2.3.0 Docker Image compiled with OpenBLAS from DockerHub](https://hub.docker.com/r/armlimited/pytorch-arm-neoverse) and runs the script at `scripts/train_model.py` in the container. 
 
 When training is complete, the model is saved for future use as an artifact of the workflow.
 

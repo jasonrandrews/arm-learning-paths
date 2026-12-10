@@ -129,7 +129,7 @@ int main()
 }
 ```
 
-Several compiler options are needed. For more information, see [Using the toolchain](https://github.com/arm/arm-toolchain/blob/arm-software/embedded/README.md#using-the-toolchain).
+Several compiler options are needed. For more information, see [Using the toolchain](https://github.com/arm/arm-toolchain/blob/arm-software/arm-software/embedded/README.md#using-the-toolchain).
 
 To build for Armv6-M, run:
 

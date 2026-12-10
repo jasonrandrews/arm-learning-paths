@@ -88,10 +88,6 @@ further_reading:
         title: ML Evaluation Kit Quick Start Guide
         link: https://gitlab.arm.com/artificial-intelligence/ethos-u/ml-embedded-evaluation-kit/-/blob/main/docs/quick_start.md
         type: documentation
-    - resource:
-        title: Creating ML applications for embedded devices on Arm Virtual Hardware
-        link: https://devsummit.arm.com/flow/arm/devsummit22/sessions-catalog/page/sessions/session/1656589322296001Tbrk
-        type: website
 
 ### FIXED, DO NOT MODIFY
 # ================================================================================

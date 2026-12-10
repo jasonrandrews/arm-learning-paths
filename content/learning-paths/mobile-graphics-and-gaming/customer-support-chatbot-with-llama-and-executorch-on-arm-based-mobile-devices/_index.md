@@ -90,7 +90,7 @@ operatingsystems:
 further_reading:
     - resource:
         title: ExecuTorch Overview
-        link: https://pytorch.org/executorch-overview
+        link: https://docs.pytorch.org/executorch/stable/index.html
         type: website
     - resource:
         title: ExecuTorch Documentation

@@ -24,7 +24,7 @@ The next steps explain how to compile and run the Llama 3 model.
 
 ## Download and export the Llama 3 8B model
 
-To get started with Llama 3, you can obtain the pre-trained parameters by visiting [Meta's Llama Downloads](https://llama.meta.com/llama-downloads/) page.
+To get started with Llama 3, you can obtain the pre-trained parameters by visiting [Meta's Llama Downloads](https://dev.meta.ai/) page.
 
 Request access by filling out your details, and read through and accept the Responsible Use Guide. This grants you a license and a download link that is valid for 24 hours. The Llama 3 8B model is used for this part, but the same instructions apply for other models.
 

@@ -46,10 +46,6 @@ further_reading:
         link: https://github.com/ARM-software/open-iot-sdk
         type: website
     - resource:
-        title: Arm Speech Recognition Total Solution example video, using the Arm Open IoT SDK, Corstone-310 and AVH
-        link: https://devsummit.arm.com/flow/arm/devsummit22/sessions-catalog/page/sessions/session/16600464346670018mPQ
-        type: website
-    - resource:
         title: Learn more about the Corstone reference systems
         link: https://www.arm.com/products/silicon-ip-subsystems/
         type: website

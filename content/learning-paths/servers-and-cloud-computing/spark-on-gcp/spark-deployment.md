@@ -41,7 +41,7 @@ OpenJDK 64-Bit Server VM (Red_Hat-17.0.16.0.8-1) (build 17.0.16+8-LTS, mixed mod
 Download and install Apache Spark on your Arm-based VM:
 
 ```console
-wget https://downloads.apache.org/spark/spark-3.5.6/spark-3.5.6-bin-hadoop3.tgz
+wget https://archive.apache.org/dist/spark/spark-3.5.6/spark-3.5.6-bin-hadoop3.tgz
 tar -xzf spark-3.5.6-bin-hadoop3.tgz
 sudo mv spark-3.5.6-bin-hadoop3 /opt/spark
 ```

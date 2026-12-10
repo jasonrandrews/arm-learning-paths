@@ -91,7 +91,7 @@ further_reading:
         type: documentation
     - resource:
         title: Arm Virtual Hardware
-        link: https://arm-software.github.io/AVH/main/examples/html/GetStarted.html
+        link: https://arm-software.github.io/AVH/
         type: documentation
 
 ### FIXED, DO NOT MODIFY

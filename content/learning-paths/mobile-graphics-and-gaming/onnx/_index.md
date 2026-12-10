@@ -103,7 +103,7 @@ further_reading:
       type: tutorial
   - resource:
       title: Optimizing Models with ONNX Runtime
-      link: https://onnxruntime.ai/docs/performance/model-optimizations.html
+      link: https://onnxruntime.ai/docs/performance/model-optimizations/
       type: documentation
 
 ### FIXED, DO NOT MODIFY

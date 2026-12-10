@@ -85,7 +85,7 @@ operatingsystems:
 further_reading:
     - resource:
         title: Azure Cobalt 100 VM documentation
-        link: https://learn.microsoft.com/azure/virtual-machines/cobalt-100
+        link: https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/dpsv6-series
         type: Documentation
     - resource:
         title: Azure Virtual Machines overview

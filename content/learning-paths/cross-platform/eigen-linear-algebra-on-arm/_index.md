@@ -89,7 +89,7 @@ shared_between:
 further_reading:
     - resource:
         title: Eigen official Tutorial on Matrix class
-        link: https://libeigen.gitlab.io/docs/group__TutorialMatrixClass.html
+        link: https://libeigen.gitlab.io/eigen/docs-nightly/group__TutorialMatrixClass.html
         type: documentation
     - resource:
         title: Eigen Webinar from Linaro

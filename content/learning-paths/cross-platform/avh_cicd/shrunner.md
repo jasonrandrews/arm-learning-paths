@@ -60,4 +60,4 @@ The runner heard no (145) @5600ms
 ```
 Workflows are defined in the `.github/workflows` folder of the repository. See the GitHub Actions [documentation](https://docs.github.com/en/actions) for more information.
 
-Full instructions and further examples are given in the Arm Virtual Hardware [documentation](https://arm-software.github.io/AVH/main/examples/html/GetStarted.html).
+Full instructions and further examples are given in the Arm Virtual Hardware [documentation](https://arm-software.github.io/AVH/).

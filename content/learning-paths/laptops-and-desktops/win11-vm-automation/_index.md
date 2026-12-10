@@ -82,10 +82,6 @@ tools_software_languages:
 
 further_reading:
     - resource:
-        title: Linaro Wiki - Windows on Arm
-        link: https://wiki.linaro.org/LEG/Engineering/Kernel/WindowsOnArm
-        type: documentation
-    - resource:
         title: Botspot Virtual Machine (BVM) Project
         link: https://github.com/Botspot/bvm
         type: website

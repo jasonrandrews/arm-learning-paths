@@ -93,14 +93,6 @@ further_reading:
       link: https://www.arcee.ai
       type: website
   - resource:
-      title: Announcing the Arcee Foundation Model family
-      link: https://www.arcee.ai/blog/announcing-the-arcee-foundation-model-family
-      type: blog
-  - resource:
-      title: Deep Dive - AFM-4.5B, the first Arcee Foundation Model
-      link: https://www.arcee.ai/blog/deep-dive-afm-4-5b-the-first-arcee-foundational-model
-      type: blog
-  - resource:
       title: Amazon EC2 Graviton instances
       link: https://aws.amazon.com/ec2/graviton/
       type: documentation

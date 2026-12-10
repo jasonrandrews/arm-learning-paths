@@ -20,7 +20,7 @@ ACL is integrated into PyTorch through [oneDNN](https://github.com/oneapi-src/on
 
 ## Modify the test workflow and compare results
 
-Two different PyTorch docker images for Arm Neoverse CPUs are available on [DockerHub](https://hub.docker.com/r/armswdev/pytorch-arm-neoverse). 
+Two different PyTorch docker images for Arm Neoverse CPUs are available on [DockerHub](https://hub.docker.com/r/armlimited/pytorch-arm-neoverse). 
 
 Up until this point, you used the `r24.07-torch-2.3.0-openblas` container image to run workflows. The oneDNN container image is also available to use in workflows. These images represent two different PyTorch backends which handle the PyTorch model execution.
 

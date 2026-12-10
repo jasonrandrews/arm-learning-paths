@@ -37,7 +37,7 @@ ROS 2 serves as the foundation for many modern automotive software platforms, pa
 
 ## What is Autoware Open AD Kit?
 
-[Open AD Kit](https://autoware.org/open-ad-kit/), the first SOAFEE blueprint, is a collaborative initiative within the [Autoware](https://autoware.org/) and SOAFEE ecosystems. Developed with contributions from Autoware Foundation members and alliance partners, its goal is to enable Autoware as a fully software-defined platform.
+[Open AD Kit](https://autowarefoundation.github.io/open-ad-kit-docs/), the first SOAFEE blueprint, is a collaborative initiative within the [Autoware](https://autoware.org/) and SOAFEE ecosystems. Developed with contributions from Autoware Foundation members and alliance partners, its goal is to enable Autoware as a fully software-defined platform.
 
 The Autoware Foundation hosts Autoware, the world's leading open-source autonomous driving project.
 

@@ -75,5 +75,4 @@ title: "Learn more about Arm Servers and Cloud Computing"
 | [Gain up to 35% performance benefits for deploying Redis on AWS Graviton2](https://developer.arm.com/community/arm-community-blogs/b/servers-and-cloud-computing-blog/posts/redis-on-aws-graviton2) | Blog |
 | [Tune it Up: Improving Redis Performance for Ampere A1 on Oracle Linux in OCI](https://blogs.oracle.com/linux/post/redis-a1-oracle-linux-oci) | Blog |
 | [Improve Redis performance up to 36% by deploying on Alibaba Cloud Yitian 710 instances](https://developer.arm.com/community/arm-community-blogs/b/servers-and-cloud-computing-blog/posts/improve-redis-performance-by-deploying-on-alibaba-cloud-yitian-710-instances) | Blog |
-| [Benchmarking the AWS Graviton2 with KeyDB – M6g up to 65% faster](https://docs.keydb.dev/blog/2020/03/02/blog-post/) | Blog |
 | [Making Pelikan fly on Arm: Diving deeper into our adventures with Tau T2A VMs](https://www.gomomento.com/blog/making-pelikan-fly-on-arm-diving-deeper-into-adventures-with-tau-t2a-vms) | Blog |

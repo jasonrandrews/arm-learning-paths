@@ -9,7 +9,7 @@ layout: "learningpathall"
 
 ## Before you begin
 
-This Learning Path explains how to perform automotive software development using the [System76 Thelio Astra](https://system76.com/arm) Linux desktop computer running Ubuntu. 
+This Learning Path explains how to perform automotive software development using the [System76 Thelio Astra](https://system76.com/autonomous-vehicles/) Linux desktop computer running Ubuntu. 
 
 Before you begin, install Multipass using the [Multipass install guide](/install-guides/multipass/) for Arm Linux. You can then use Multipass to create a cloud-style virtual machine on your desktop computer. 
 

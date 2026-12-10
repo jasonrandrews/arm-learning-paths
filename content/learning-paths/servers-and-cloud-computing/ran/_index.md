@@ -80,10 +80,6 @@ tools_software_languages:
 
 further_reading:
     - resource:
-        title: 5G Infrastructure
-        link: https://www.arm.com/en/markets/5g/infrastructure
-        type: website
-    - resource:
         title: Arm RAN Acceleration Library Reference Guide
         link: https://developer.arm.com/documentation/102249
         type: documentation

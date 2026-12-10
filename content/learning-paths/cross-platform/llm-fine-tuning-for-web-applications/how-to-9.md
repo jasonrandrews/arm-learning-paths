@@ -9,7 +9,7 @@ layout: learningpathall
 ####  Fine Tune Model Preparation
 
 - From the [Huggingface](https://huggingface.co/) need to apply for Repo access [Meta's Llama 3.2 language models](https://huggingface.co/meta-llama/Llama-3.2-1B).
--   Download params.json and tokenizer.model from [Llama website](https://www.llama.com/llama-downloads/) or [Hugging Face](https://huggingface.co/meta-llama/Llama-3.2-1B). 
+-   Download params.json and tokenizer.model from [Llama website](https://dev.meta.ai/) or [Hugging Face](https://huggingface.co/meta-llama/Llama-3.2-1B). 
 -   After fine-tuning the model, export the adapter_model.safetensors file locally and convert it to the adapter_model.pth format to .pte format.
 
 ```python

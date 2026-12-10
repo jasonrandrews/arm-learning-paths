@@ -70,10 +70,6 @@ tools_software_languages:
 
 further_reading:
     - resource:
-        title: How to setup Windows on Arm for LLVM development
-        link: https://old.linaro.org/blog/how-to-set-up-windows-on-arm-for-llvm-development/
-        type: blog
-    - resource:
         title: LLVM - Windows on Arm
         link: https://linaro.atlassian.net/wiki/spaces/LLVM/overview/
         type: website

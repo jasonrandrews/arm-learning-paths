@@ -23,7 +23,7 @@ The Lenovo [Duet Gen 9](https://www.lenovo.com/us/en/p/laptops/lenovo/lenovo-edu
 
 ### Linux
 
-The System76 [Thelio Astra](https://www.system76.com/arm/) is a powerful Arm-based desktop computer designed by System76 and ships with Ubuntu installed. 
+The System76 [Thelio Astra](https://system76.com/tech-docs/models/thelio-astra-a1-n1/specs/) is a powerful Arm-based desktop computer designed by System76 and ships with Ubuntu installed. 
 
 Both Windows and ChromeOS have a Linux subsystem which can be used for software development tasks. Read [WSL for Windows on Arm](/learning-paths/laptops-and-desktops/wsl2/) to learn more.
 

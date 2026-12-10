@@ -97,7 +97,7 @@ further_reading:
         type: documentation
     - resource:
         title: Isaac Lab 3.0 Beta 2 Documentation
-        link: https://isaac-sim.github.io/IsaacLab/release/3.0.0-beta2/index.html
+        link: https://isaac-sim.github.io/IsaacLab/main/index.html
         type: documentation
     - resource:
         title: Isaac Sim and Isaac Lab learning path

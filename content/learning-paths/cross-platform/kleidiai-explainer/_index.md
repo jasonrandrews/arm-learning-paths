@@ -95,10 +95,6 @@ further_reading:
         title: KleidiAI documentation
         link: https://gitlab.arm.com/kleidi/kleidiai/-/blob/main/docs/matmul_qsi4cx/README.md?ref_type=heads
         type: documentation
-    - resource:
-        title: KleidiAI visualized
-        link: https://community.arm.com/arm-community-blogs/b/ai-and-ml-blog/posts/kleidiai
-        type: blog
 
 ### FIXED, DO NOT MODIFY
 # ================================================================================

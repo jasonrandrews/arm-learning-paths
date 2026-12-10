@@ -22,7 +22,7 @@ Run the commands shown to download and install Zookeeper on node 1:
 ```console
 mkdir Zookeeper_node1
 cd Zookeeper_node1
-wget https://dlcdn.apache.org/zookeeper/zookeeper-3.9.2/apache-zookeeper-3.9.2-bin.tar.gz
+wget https://archive.apache.org/dist/zookeeper/zookeeper-3.9.2/apache-zookeeper-3.9.2-bin.tar.gz
 tar -xzf apache-zookeeper-3.9.2-bin.tar.gz
 cd apache-zookeeper-3.9.2-bin
 ```
@@ -76,7 +76,7 @@ Run the following commands to download and install Zookeeper node 2:
 ```console
 mkdir Zookeeper_node2
 cd Zookeeper_node2
-wget https://dlcdn.apache.org/zookeeper/zookeeper-3.9.2/apache-zookeeper-3.9.2-bin.tar.gz
+wget https://archive.apache.org/dist/zookeeper/zookeeper-3.9.2/apache-zookeeper-3.9.2-bin.tar.gz
 tar -xzf apache-zookeeper-3.9.2-bin.tar.gz
 cd apache-zookeeper-3.9.2-bin
 ```
@@ -129,7 +129,7 @@ Run the following commands to download and install Zookeeper node 3:
 ```console
 mkdir Zookeeper_node3
 cd Zookeeper_node3
-wget https://dlcdn.apache.org/zookeeper/zookeeper-3.9.2/apache-zookeeper-3.9.2-bin.tar.gz
+wget https://archive.apache.org/dist/zookeeper/zookeeper-3.9.2/apache-zookeeper-3.9.2-bin.tar.gz
 tar -xzf apache-zookeeper-3.9.2-bin.tar.gz
 cd apache-zookeeper-3.9.2-bin
 ```

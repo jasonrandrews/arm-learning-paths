@@ -76,7 +76,7 @@ typedef Matrix<double, 4, 4> Matrix4d;
 typedef Matrix<std::complex<double>, 4, 4> Matrix4cd;
 ```
 
-For a complete list, refer to [Global matrix typedefs](https://libeigen.gitlab.io/docs/group__matrixtypedefs.html).
+For a complete list, refer to [Global matrix typedefs](https://libeigen.gitlab.io/eigen/docs-nightly/group__matrixtypedefs.html).
 
 ### Vector
 
@@ -102,7 +102,7 @@ All basic mathematical operations and major known functions are defined on top o
 
 There are more specialized classes for both storage types, like the `Tensor` class and operations, like FFT and Solvers, in the `unsupported` folder.
 
-In this Learning Path, you will test Eigen using a few examples with emphasis on Arm CPUs. For full documentation and a list of all supported types and operations on them, see the [Eigen documentation](https://libeigen.gitlab.io/docs/).
+In this Learning Path, you will test Eigen using a few examples with emphasis on Arm CPUs. For full documentation and a list of all supported types and operations on them, see the [Eigen documentation](https://libeigen.gitlab.io/eigen/docs-nightly/).
 
 ## Numerical solvers
 
@@ -112,7 +112,7 @@ This Learning Path does not go into depth on what the solvers do, but the numeri
 
 Areas such as 3D, Video, Audio, and Machine Learning/Deep Learning heavily use linear algebra and tools like Eigen are *extremely useful* because they provide the necessary fundamentals with the necessary performance optimizations that would otherwise be too difficult to implement.
 
-Eigen provides many solvers such as LLT, LDLT, Partial, and Full Pivot LU decompositions. For the complete list, check [Catalogue of dense decompositions](https://libeigen.gitlab.io/docs/group__TopicLinearAlgebraDecompositions.html).
+Eigen provides many solvers such as LLT, LDLT, Partial, and Full Pivot LU decompositions. For the complete list, check [Catalogue of dense decompositions](https://libeigen.gitlab.io/eigen/docs-nightly/group__TopicLinearAlgebraDecompositions.html).
 
 For example, LU decomposition of a 2D matrix can be done with Eigen. 
 

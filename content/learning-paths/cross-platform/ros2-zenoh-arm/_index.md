@@ -105,7 +105,7 @@ further_reading:
         type: documentation
     - resource:
         title: Navigation2 getting started
-        link: https://docs.nav2.org/getting_started/index.html
+        link: https://docs.nav2.org/
         type: documentation
     - resource:
         title: Gazebo Harmonic getting started

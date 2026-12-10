@@ -9,7 +9,7 @@ layout: learningpathall
 ## ExecuTorch Profiling Tools
 You can use [ExecuTorch](https://pytorch.org/executorch/stable/index.html) for running PyTorch models on constrained devices like mobile. As so many models are developed in PyTorch, this is a useful way to quickly deploy them to mobile devices, without the requirement for conversion tools such as Google's [ai-edge-torch](https://github.com/google-ai-edge/ai-edge-torch) to convert them into tflite.
 
-To get started on ExecuTorch, you can follow the instructions on the [PyTorch website](https://pytorch.org/executorch/stable/getting-started-setup). To then deploy on Android, you can also find instructions on the [Pytorch website](https://pytorch.org/executorch/stable/demo-apps-android.html). If you do not already have ExecuTorch running on Android, follow these instructions first.
+To get started on ExecuTorch, you can follow the instructions on the [PyTorch website](https://pytorch.org/executorch/stable/getting-started-setup). To then deploy on Android, you can also find instructions on the [Pytorch website](https://docs.pytorch.org/executorch/stable/using-executorch-android.html). If you do not already have ExecuTorch running on Android, follow these instructions first.
 
 ExecuTorch comes with a set of profiling tools, but currently they are aimed at Linux, and not Android. The [ExecuTorch profiling instructions for Linux](https://pytorch.org/executorch/main/tutorials/devtools-integration-tutorial.html) can be adapted for use on Android.
 

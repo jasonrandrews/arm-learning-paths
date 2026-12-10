@@ -65,7 +65,7 @@ With the development environment and toolchain configured, prepare the model for
 
 ## Pre-process the PyTorch model for NPU delegation
 
-The ExecuTorch [Ahead-of-Time (AOT)](https://github.com/pytorch/executorch/blob/main/examples/arm/aot_arm_compiler.py) pipeline takes a PyTorch model (a `torch.nn.Module`) and produces a `.pte` binary file. The ExecuTorch runtime uses this file for inference.
+The ExecuTorch [Ahead-of-Time (AOT)](https://github.com/pytorch/executorch/tree/main/examples/arm) pipeline takes a PyTorch model (a `torch.nn.Module`) and produces a `.pte` binary file. The ExecuTorch runtime uses this file for inference.
 
 The following example shows a PyTorch model, `add.py`, that performs a single addition:
 

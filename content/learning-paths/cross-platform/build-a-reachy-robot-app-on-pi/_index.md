@@ -105,11 +105,11 @@ further_reading:
         type: blog
     - resource:
         title: Reachy Mini Python SDK documentation
-        link: https://pollen-robotics.github.io/reachy-mini-sdk/
+        link: https://pollen-robotics.github.io/reachy_mini/
         type: documentation
     - resource:
         title: Reachy Mini project examples
-        link: https://github.com/pollen-robotics/reachy-mini-sdk/tree/main/examples
+        link: https://github.com/pollen-robotics/reachy_mini/tree/main/examples
         type: website
     - resource:
         title: MediaPipe Gesture Recognizer guide

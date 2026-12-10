@@ -29,7 +29,7 @@ layout: installtoolsall         # DO NOT MODIFY. Always true for tool install ar
 
 The Chromium browser runs on Windows on Arm as a native ARM64 application, and is available on Arm Linux distributions.
 
-[The Chromium area of woolyss.com](https://chromium.woolyss.com/) provides Chromium downloads. 
+[The Chromium download page](https://www.chromium.org/getting-involved/download-chromium/) provides Chromium download options. 
 
 {{% notice Account sync %}}
 Google API keys are missing from Chromium, so you will not be able to sync information with your Google account.
@@ -59,7 +59,7 @@ Depending on your version of Ubuntu, Chromium may be installed as a snap from th
 
 Chromium is available as a native ARM64 application for Windows on Arm. 
 
-1. Visit the [download section of woolyss.com](https://chromium.woolyss.com/#windows-on-arm) for the current releases. 
+1. Visit the [Chromium download page](https://www.chromium.org/getting-involved/download-chromium/) for the current releases. 
 
 2. Click on **Installer** for the version you want to use.
 

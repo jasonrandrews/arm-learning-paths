@@ -107,7 +107,7 @@ further_reading:
         type: documentation
     - resource:
         title: .NET on Arm
-        link: https://learn.microsoft.com/dotnet/core/install/linux-arm64
+        link: https://learn.microsoft.com/en-us/dotnet/core/install/linux
         type: documentation
     - resource:
         title: SixLabors ImageSharp

@@ -66,8 +66,6 @@ TensorFlow uses [`xxd`](https://linux.die.net/man/1/xxd/) to convert TensorFlow 
 
 [Apache TVM](https://tvm.apache.org/) is an open-source compiler framework for ML and can be used on microcontrollers.
 
-The ML ecosystem is changing rapidly with many new companies and software. You can refer to the [AI Ecosystem Catalog](https://www.arm.com/partners/ai-ecosystem-catalog/) to find ML solutions for Cortex-M microcontrollers.
-
 ### Ethos optimized model
 
 [Vela](https://pypi.org/project/ethos-u-vela/) is used to compile a TFLM neural network model into an optimized version that can run on hardware containing an Arm Ethos-U NPU.
@@ -106,7 +104,7 @@ Refer to the [Open-IoT-SDK repository](https://github.com/ARM-software/open-iot-
 
 ### TVM example
 
-To learn about TVM, refer to [Running TVM on bare metal Cortex-M55 and Ethos-U55 NPU with CMSIS-NN](https://tvm.apache.org/docs/how_to/work_with_microtvm/micro_ethosu.html).
+To learn about TVM, refer to [Running TVM on bare metal Cortex-M55 and Ethos-U55 NPU with CMSIS-NN](https://tvm.apache.org/docs/).
 
 You will learn the basics of TVM and more about [CMSIS-NN](https://github.com/ARM-software/CMSIS-NN/), the software library of efficient neural network kernels for Cortex-M.
 

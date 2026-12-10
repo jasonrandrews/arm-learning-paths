@@ -20,7 +20,7 @@ Run the commands shown to download and setup Kafka on node 1:
 ```console
 mkdir kafka_node1
 cd kafka_node1
-wget https://dlcdn.apache.org/kafka/3.7.0/kafka_2.13-3.7.0.tgz
+wget https://archive.apache.org/dist/kafka/3.7.0/kafka_2.13-3.7.0.tgz
 tar -xzf kafka_2.13-3.7.0.tgz
 cd  kafka_2.13-3.7.0
 ```
@@ -56,7 +56,7 @@ Run the commands shown to download and setup Kafka on node 2:
 ```console
 mkdir kafka_node2
 cd kafka_node2
-wget https://dlcdn.apache.org/kafka/3.7.0/kafka_2.13-3.7.0.tgz
+wget https://archive.apache.org/dist/kafka/3.7.0/kafka_2.13-3.7.0.tgz
 tar -xzf kafka_2.13-3.7.0.tgz
 cd  kafka_2.13-3.7.0
 ```
@@ -92,7 +92,7 @@ Run the commands shown to download and setup Kafka on node 3:
 ```console
 mkdir kafka_node3
 cd kafka_node3
-wget https://dlcdn.apache.org/kafka/3.7.0/kafka_2.13-3.7.0.tgz
+wget https://archive.apache.org/dist/kafka/3.7.0/kafka_2.13-3.7.0.tgz
 tar -xzf kafka_2.13-3.7.0.tgz
 cd  kafka_2.13-3.7.0
 ```

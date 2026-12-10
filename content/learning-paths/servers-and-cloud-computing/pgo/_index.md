@@ -104,7 +104,7 @@ further_reading:
         type: documentation
     - resource:
         title: LLVM Thin-LTO
-        link: https://clang.llvm.org/docs/Thin-LTO.html
+        link: https://clang.llvm.org/docs/ThinLTO.html
         type: documentation
 
 

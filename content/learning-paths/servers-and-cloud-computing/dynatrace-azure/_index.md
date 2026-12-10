@@ -91,7 +91,7 @@ further_reading:
       type: website
   - resource:
       title: Dynatrace OneAgent documentation
-      link: https://docs.dynatrace.com/docs/observe/infrastructure-monitoring/hosts/installation
+      link: https://docs.dynatrace.com/latest/ingest/servers
       type: documentation
   - resource:
       title: Dynatrace ActiveGate documentation

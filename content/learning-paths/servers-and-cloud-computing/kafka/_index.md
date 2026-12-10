@@ -93,7 +93,7 @@ further_reading:
         type: documentation
     - resource: 
         title: Zookeeper Documentation
-        link: https://zookeeper.apache.org/documentation.html
+        link: https://zookeeper.apache.org/doc/current/
         type: documentation
     - resource:
         title: Apache Kafka Benchmarks on AWS Graviton2

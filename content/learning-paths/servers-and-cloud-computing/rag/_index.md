@@ -86,7 +86,7 @@ tools_software_languages:
 further_reading:
     - resource:
         title: Getting started with Llama
-        link: https://llama.meta.com/get-started
+        link: https://dev.meta.ai/
         type: documentation
     - resource:
         title: Hugging Face Documentation

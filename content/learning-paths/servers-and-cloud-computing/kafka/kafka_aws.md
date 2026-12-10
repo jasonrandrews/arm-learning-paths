@@ -233,7 +233,7 @@ Using a text editor, save the code below in a file called `zookeeper_cluster.yam
            apt update
            apt install -y default-jdk
            mkdir Zookeeper_node
-           cd Zookeeper_node/ && wget https://dlcdn.apache.org/zookeeper/zookeeper-3.8.0/apache-zookeeper-3.8.0-bin.tar.gz && tar -xzf apache-zookeeper-3.8.0-bin.tar.gz && cd apache-zookeeper-3.8.0-bin
+           cd Zookeeper_node/ && wget https://archive.apache.org/dist/zookeeper/zookeeper-3.8.0/apache-zookeeper-3.8.0-bin.tar.gz && tar -xzf apache-zookeeper-3.8.0-bin.tar.gz && cd apache-zookeeper-3.8.0-bin
 
   - name: On zookeeper1 instance create Zookeeper directory
     when: "'zookeeper1' in group_names"
@@ -385,7 +385,7 @@ Using a text editor, save the code below in a file called `kafka_cluster.yaml`. 
            apt update
            apt install -y default-jdk
            mkdir kafka_node
-           cd kafka_node/ && wget https://dlcdn.apache.org/kafka/3.5.0/kafka_2.13-3.5.0.tgz && tar -xzf kafka_2.13-3.5.0.tgz && cd kafka_2.13-3.5.0
+           cd kafka_node/ && wget https://archive.apache.org/dist/kafka/3.5.0/kafka_2.13-3.5.0.tgz && tar -xzf kafka_2.13-3.5.0.tgz && cd kafka_2.13-3.5.0
 
   - name: On all kafka instances create log directory
     shell: mkdir /tmp/kafka-logs
@@ -548,7 +548,7 @@ Using a text editor, save the code below in a file called `client.yaml`. It will
            apt update
            apt install -y default-jdk
            mkdir kafka_node
-           cd kafka_node/ && wget https://dlcdn.apache.org/kafka/3.5.0/kafka_2.13-3.5.0.tgz && tar -xzf kafka_2.13-3.5.0.tgz && cd kafka_2.13-3.5.0
+           cd kafka_node/ && wget https://archive.apache.org/dist/kafka/3.5.0/kafka_2.13-3.5.0.tgz && tar -xzf kafka_2.13-3.5.0.tgz && cd kafka_2.13-3.5.0
            
   - name: Create a topic
     command: /home/ubuntu/kafka_node/kafka_2.13-3.5.0/bin/kafka-topics.sh --create --topic test-topic --bootstrap-server {{kf_1_ip}}:9092,{{kf_2_ip}}:9092,{{kf_3_ip}}:9092 --replication-factor 3 --partitions 64

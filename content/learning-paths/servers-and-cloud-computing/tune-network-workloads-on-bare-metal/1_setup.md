@@ -28,7 +28,7 @@ sudo apt install -y openjdk-21-jdk
 Download and extract Tomcat:
 
 ```bash
-wget -c https://dlcdn.apache.org/tomcat/tomcat-11/v11.0.10/bin/apache-tomcat-11.0.10.tar.gz
+wget -c https://archive.apache.org/dist/tomcat/tomcat-11/v11.0.10/bin/apache-tomcat-11.0.10.tar.gz
 tar xzf apache-tomcat-11.0.10.tar.gz
 ```
 

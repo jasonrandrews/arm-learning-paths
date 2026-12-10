@@ -90,7 +90,7 @@ further_reading:
         type: documentation
     - resource:
         title: Unity Burst compiler documentation
-        link: https://docs.unity3d.com/Manual/com.unity.burst.html
+        link: https://docs.unity3d.com/Packages/com.unity.burst@1.8/manual/index.html
         type: documentation
 
 ### FIXED, DO NOT MODIFY

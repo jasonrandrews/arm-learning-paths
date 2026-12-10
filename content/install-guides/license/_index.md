@@ -51,4 +51,4 @@ Legacy product versions do not support UBL licensing and use FlexLM [floating li
 
 ## User-based Licensing Video Tutorials
 
-In addition to the set up and install instructions below, a collection of video tutorials are available on [Arm Developer](https://developer.arm.com//Tools%20and%20Software/User-based%20Licensing).
+In addition to the set up and install instructions below, a collection of video tutorials are available on [Arm Developer](https://support.arm.com/user-based-licensing).

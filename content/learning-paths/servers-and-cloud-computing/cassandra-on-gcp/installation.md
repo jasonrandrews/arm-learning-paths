@@ -38,7 +38,7 @@ sudo zypper install -y java-17-openjdk java-17-openjdk-devel
 ## Download Cassandra
 
 ```console
-wget https://downloads.apache.org/cassandra/5.0.5/apache-cassandra-5.0.5-bin.tar.gz
+wget https://archive.apache.org/dist/cassandra/5.0.5/apache-cassandra-5.0.5-bin.tar.gz
 ```
 
 {{% notice Note %}}

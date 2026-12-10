@@ -38,7 +38,7 @@ Use a text editor to edit the file `/etc/mongod.conf` and replace the contents o
 
 ```console
 # Configuration Options: https://docs.mongodb.org/manual/reference/configuration-options/
-# Log Messages/Components: https://docs.mongodb.com/manual/reference/log-messages/index.html
+# Log Messages/Components: https://www.mongodb.com/docs/manual/reference/log-messages/
 
 systemLog:
   destination: file
